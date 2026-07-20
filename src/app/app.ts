@@ -1,9 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { ConsultaFilme } from "./consulta-filme/consulta-filme";
+import { ListaFilmes } from "./lista-filmes/lista-filmes";
 
 @Component({
   selector: 'app-root',
-  imports: [ConsultaFilme],
+  imports: [ ListaFilmes],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
